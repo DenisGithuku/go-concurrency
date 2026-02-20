@@ -41,4 +41,7 @@ func main() {
 	default:
 		fmt.Println("No communication")
 	}
+
+	// fan-out-in
+	simulate()
 }
